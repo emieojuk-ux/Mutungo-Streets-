@@ -1,0 +1,6 @@
+{
+  "name": "Solara Bay",
+  "description": "A 3D open-world crime-action sandbox game set in the coastal city of Solara Bay, built with Three.js and Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
